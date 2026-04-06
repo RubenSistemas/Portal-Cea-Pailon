@@ -1,0 +1,314 @@
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #c9c0e6ca;
+    }
+  
+    .encabezado{    
+        position: sticky;
+        z-index: 1;
+        top: 0;
+        left: 0;
+        height: 75px;
+        width: 100%;
+        text-align: center;
+        line-height: 0.9;
+        color: white;
+        border: 0.5px solid black;
+        background-color: rgb(34, 34, 136);
+        /*background: linear-gradient(150deg, #003366 33%, #66cc99 33%, #66cc99 66%, #ffffff 66%);  */
+    }
+    .encabezado:hover{
+        color: orange;
+    }
+    #titulo{
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    #logo1, #logo2 {
+        margin: 0;
+        padding: 0;
+        max-width: 100px; /* Máximo ancho */
+        width: 80px; /* Ancho fijo */
+        height: auto; /* Mantiene la proporción */
+    }
+    
+    #logo1 {
+        position: fixed;
+        top: 5px 0px 0px 0px;
+        right: 20px;
+    }
+    
+    #logo2 {
+        position: fixed;
+        top: 5px 0px 0px 0px;
+        left: 20px;
+    }
+
+    
+    
+    .navbar {
+        position: fixed;
+        display: flex;
+        align-items: center; /* Alinear verticalmente */
+        justify-content: center;
+        background-color: green;
+        flex-wrap: nowrap;
+        width: 100%; 
+        z-index: 1;
+        padding: 3px 0px;
+    }
+
+    button {
+        position: relative;
+        flex: 1;
+        margin: 0;
+        padding: 5px 0px 5px 0px;
+        background-color: green;
+        cursor: pointer;
+        transition: background-color 0.3s;
+        max-width: 100%;
+        overflow: hidden; /* Ocultar el desbordamiento */
+        text-overflow: ellipsis; /* Mostrar puntos suspensivos si el texto es demasiado largo */
+    }
+    
+    button:hover {
+        color: black;
+        background-color: orange;
+     }
+
+    .collapse-btn {
+        background-color: rgb(64, 66, 64);
+        color: white;
+        border: none;
+        padding: 9px;
+        cursor: pointer;
+        font-size: 20px;
+        display: none; /* Ocultar por defecto */
+        margin-left: auto; /* Alinear a la derecha */
+        justify-content: space-between;
+        width: 100%;
+        align-items: center;
+        position: fixed;
+        border: solid white 1px;
+        border-radius: 10px;
+    }
+
+    .collapse-btn:hover{
+        background-color: green;
+        color: white;
+    }
+
+    .collapse-container {
+        padding: 0px; /* Espaciado interior */
+        background-color: #f0f0f0; /* Color de fondo */
+        }
+
+
+    .span-left {
+            float: left; /* Alinear a la izquierda */
+        }
+        .span-right {
+            float: right; /* Alinear a la derecha */
+        }
+        /* Limpiar el float */
+        .collapse-btn::after {
+            content: "";
+            display: table;
+            clear: both; /* Limpiar el float */
+        }
+ /* contenedor de lista desplegable */
+    .dropdown {
+        position: relative;
+        margin: 0;
+        padding: 0;
+    }
+     /* contenedor de botones */
+    .dropdown button {
+        color: white;
+        font-size: 16px;
+        flex: 1;
+        margin: 0;
+        font-size: 20px;
+        padding: 5px 25px;
+        background-color: green;
+        cursor: pointer;
+        transition: background-color 0.3s;
+        max-width: 100%;
+        border:none;
+    }
+
+    .dropdown button:hover{
+        color: black;
+        background-color: orange;
+    }
+/* contenedor de elementos de lista desplegable */
+    .dropdown-content {
+        display: none; 
+        font-size: 16px;
+        position: absolute;
+        background-color: #f0f1ad;
+        min-width: 200px;
+        z-index: 1;
+    }
+    /* elementos de lista desplegable */
+
+    .dropdown-content a {
+        color: black;
+        padding: 5px 15px;
+        text-decoration: none;
+        display: block;
+    }
+    .dropdown-content a:hover {
+        background-color: orange;
+    }
+
+ /* contenedor de sección*/
+ .content {
+    padding: 5px;
+    border: 1px solid #ccc;
+}
+.section {
+    line-height: 1.5; /* interlineado*/
+    display: none;
+    background-color:#dedecc ;
+    margin-top: 40px;
+    margin-bottom: 34px;
+    padding: 10px;
+    text-align: justify;
+}
+.active {
+    display: block;
+}
+h2{
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+/* redes sociales............ */
+
+footer{    
+    background-color: #056622;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    padding: 0;
+    margin: 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+       }     
+   .social{
+    margin: 6px 0;/*separacion desde menu*/
+    
+       }
+   .social a{
+   text-decoration: none;
+    padding: 0 20px;
+    color: white;
+       }
+       /*color de los iconossociales hover*/
+    .social a:hover{
+    color: black;
+    background-color: white;
+       }
+
+
+
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+
+    #logo1, #logo2 {
+        width: 60px; /* Ajustar el tamaño en pantallas más pequeñas */
+    }
+    #titulo{
+        font-size: 0.8rem;
+        display: block;
+    }
+    .dropdown button{
+        font-size: 0.9rem;
+        padding: 5px 20px;
+    }
+    .dropdown-content{
+        font-size: 0.9rem;
+    }
+    .encabezado{    
+        height: 3.7rem;
+    }
+    #titulo{
+        font-size: 1rem;
+        line-height: 1.2;
+    }
+    
+    
+
+
+       /*adaptacion a diferentes pantallas*/
+
+
+@media (max-width: 576px) {
+
+#logo1, #logo2 {
+    width: 50px; /* Ajustar aún más el tamaño en pantallas muy pequeñas */
+}
+.encabezado{    
+    height: 3.4rem;
+}
+#titulo{
+    font-size: 0.8rem;
+    line-height: 1.3;
+
+}
+
+.dropdown button{
+    font-size: 0.9rem;
+    padding: 5px 20px;
+    width: 100%;
+    text-align: left;
+}
+
+footer{
+    font-size: 0.8rem;
+    padding: 0.5rem;
+}
+
+.social a{
+    padding: 1rem;
+}
+
+
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        display: none; /* Ocultar la barra de navegación por defecto */
+    }
+    .dropdown {
+        width: 100%;
+    }
+    
+    .collapse-btn {
+        display: block; /* Mostrar el botón de colapsar */
+        font-size: 1rem;
+        padding: 0.9rem;
+    }
+    }
+    
+
+}
+
+
+
+
+
+

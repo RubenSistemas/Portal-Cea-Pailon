@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navegación Responsiva</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .navbar {
+            display: flex;
+            background-color: #333;
+            flex-wrap: wrap;
+            padding: 10px;
+            align-items: center; /* Alinear verticalmente */
+        }
+        .collapse-container {
+            display: flex;
+            justify-content: space-between; /* Espacio entre el texto y el botón */
+            width: 100%;
+            padding: 10px; /* Espaciado para el contenedor */
+        }
+        .collapse-btn {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            display: none; /* Ocultar por defecto */
+        }
+        .dropdown {
+            position: relative;
+            margin: 5px;
+        }
+        .dropdown button {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .dropdown-content {
+            display: none; /* Ocultar por defecto */
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            z-index: 1;
+        }
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                align-items: flex-start;
+                display: none; /* Ocultar la barra de navegación por defecto */
+            }
+            .dropdown {
+                width: 100%;
+            }
+            .dropdown button {
+                width: 100%;
+                text-align: left;
+            }
+            .collapse-btn {
+                display: block; /* Mostrar el botón de colapsar */
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="collapse-container">
+    <span>Barra de navegación</span>
+    <button class="collapse-btn" onclick="toggleNavbar()">☰ Menu</button>
+</div>
+
+<div class="navbar" id="navbar">
+    <div class="dropdown">
+        <button onclick="toggleDropdown(this)">Inicio</button>
+        <div class="dropdown-content">
+            <a href="#" onclick="navigateTo('index.html', 'seccion1')">Inicio</a>
+            <a href="#" onclick="navigateTo('index.html', 'seccion2')">Quienes somos</a>
+            <a href="#" onclick="navigateTo('index.html', 'seccion3')">Misión - Visión</a>
+            <a href="#" onclick="navigateTo('index.html', 'seccion4')">Plantel Docente</a>
+        </div>
+    </div>
+    <div class="dropdown">
+        <button onclick="toggleDropdown(this)">Programas Académicos</button>
+        <div class="dropdown-content">
+            <a href="#" onclick="navigateTo('pagina2.html', 'seccion5')">Área Humanística</a>
+            <a href="#" onclick="navigateTo('pagina2.html', 'seccion6')">Área Técnica</a>
+            <a href="#" onclick="navigateTo('pagina2.html', 'seccion7')">Modalidad de Estudio</a>
+            <a href="#" onclick="navigateTo('pagina2.html', 'seccion8')">Certificaciones y Títulos</a>
+        </div>
+    </div>
+    <div class="dropdown">
+        <button onclick="toggleDropdown(this)">Actividades y Eventos</button>
+        <div class="dropdown-content">
+            <a href="#" onclick="navigateTo('pagina3.html', 'seccion9')">Calendario Académico</a>
+            <a href="#" onclick="navigateTo('pagina3.html', 'seccion10')">Galería de fotos</a>
+            <a href="#" onclick="navigateTo('pagina3.html', 'seccion11')">Preguntas Frecuentes</a>
+            <a href="#" onclick="navigateTo('pagina3.html', 'seccion12')">Concurso de Proyectos</a>
+        </div>
+    </div>
+    <div class="dropdown">
+        <button onclick="toggleDropdown(this)">Inscripción contáctanos</button>
+        <div class="dropdown-content">
+            <a href="#" onclick="navigateTo('pagina4.html', 'seccion13')">Inscribirse</a>
+            <a href="#" onclick="navigateTo('pagina4.html', 'seccion14')">Reservas</a>
+            <a href="#" onclick="navigateTo('pagina4.html', 'seccion15')">Rudeal</a>
+            <a href="#" onclick="navigateTo('pagina4.html', 'seccion16')">Contáctanos</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    function navigateTo(page, section) {
+        // Aquí va la lógica para navegar a la página y sección deseada
+        alert(`Navegando a ${page} en ${section}`);
+    }
+
+    function toggleNavbar() {
+        const navbar = document.getElementById('navbar');
+        if (navbar.style.display === 'none' || navbar.style.display === '') {
+            navbar.style.display = 'flex'; // Mostrar la barra de navegación
+        } else {
+            navbar.style.display = 'none'; // Ocultar la barra de navegación
+        }
+    }
+
+    function toggleDropdown(button) {
+        const dropdowns = document.querySelectorAll('.dropdown-content');
+        const dropdownContent = button.nextElementSibling;
+
+        // Cerrar todos los dropdowns
+        dropdowns.forEach(content => {
+            if (content !== dropdownContent) {
+                content.style.display = 'none';
+            }
+        });
+
+        // Alternar el dropdown actual
+        if (dropdownContent.style.display === 'block') {
+            dropdownContent.style.display = 'none'; // Ocultar la lista desplegable
+        } else {
+            dropdownContent.style.display = 'block'; // Mostrar la lista desplegable
+        }
+    }
+</script>
+
+</body>
+</html>

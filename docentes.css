@@ -1,0 +1,68 @@
+body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: auto; /* Cambiado para permitir altura dinámica */
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px; /* Añadido para espacio en móviles */
+        }
+        .organigrama {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 800px; /* Ancho máximo */
+        }
+        .nivel {
+            display: flex;
+            justify-content: center;
+            margin: 10px 0;
+            flex-wrap: wrap;
+        }
+        .cuadro {
+            border: 1px solid #333;
+            background-color: #fff;
+            padding: 10px;
+            margin: 5px;
+            border-radius: 5px;
+            text-align: center;
+            position: relative;
+            width: 120px; /* Ancho del cuadro */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para mejorar visual */
+        }
+        .linea {
+            position: absolute;
+            width: 2px;
+            background-color: #333;
+        }
+        .linea-horizontal {
+            height: 20px;
+            top: 50px; /* Ajuste para la línea horizontal */
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .linea-vertical {
+            width: 20px;
+            top: 70px; /* Ajuste para la línea vertical */
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        img {
+            width: 80px; /* Ajusta la imagen al ancho del cuadro */
+            height: 80px; /* Ajusta la altura de la imagen */
+            border-radius: 50%; /* Imagen circular */
+        }
+
+        /* Estilos responsivos */
+        @media (max-width: 600px) {
+            .cuadro {
+                width: 85px; /* Ancho del cuadro en móviles */
+            }
+            img {
+                width: 60px; /* Ancho de la imagen en móviles */
+                height: 60px; /* Altura de la imagen en móviles */
+            }
+        }
+   

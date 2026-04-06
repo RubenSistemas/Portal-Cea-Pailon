@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    
+    <style>
+       body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #c9c0e6ca;
+    }
+  
+    .encabezado{    
+        position: sticky;
+        z-index: 1;
+        top: 0;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        font-size: 13px;
+        font-weight: bold;
+        color: #272323;
+        border: 0.5px solid black;
+        background: linear-gradient(150deg, #003366 33%, #66cc99 33%, #66cc99 66%, #ffffff 66%);
+        
+    }
+    #logo1 {
+        position: fixed;
+        top: 4px;
+        right: 10px;
+        max-width: 100px; /* Ajust l tam dl lg */
+        width: 40px;
+        height: 40px;
+    }
+    #logo2 {
+        position: fixed;
+        top: 4px;
+        left: 10px;
+        max-width: 100px; 
+        width: 40px;
+        height: 40px;
+    }
+    /* contenedor de listas */
+    .navbar {
+    
+        display: flex;
+        justify-content: center;
+        background-color: green;
+        flex-wrap: nowrap;
+        width: 100%; 
+        z-index: 1;
+        padding: 2px;
+        gap: 0;
+        margin: 0;
+        position: fixed; 
+        
+    }
+    
+    button{
+        position: relative;
+        flex: 1;
+        margin: 0;
+        padding: 5px 0px 5px 0px;
+        color: white;
+        background-color: green;
+        /* font-size: 13px; */
+        cursor: pointer;
+        transition: background-color 0.3s;
+        max-width: 100%;
+    }
+    button:hover{
+        color: black;
+        background-color: orange;
+    }
+    
+    
+    
+    /* listas desplegables*/
+    .dropdown {
+        position: relative;
+        display: inline-block;
+    }
+ 
+    /* elementos de la lista desplegable*/
+    .dropdown-content {
+        font-size: 13px;
+        display: none;
+        position: absolute;
+        background-color: #e2d671a7;
+        /* min-width: 100px; */
+        width: 100%;
+        box-shadow: 8px 8px 8px 8px rgba(0,0,0,0.2);
+        z-index: 1000;
+    }
+    /* elementos de la lista*/
+    .dropdown-content a {
+        color: black;
+        padding: 10px 4px;
+        text-decoration: none;
+        display: block;
+        margin: 0;
+    }
+    
+    .dropdown-content a:hover {
+        color: white;
+        background-color: orange;
+    }
+    /* para que la lista sea desplegable */
+    .dropdown:hover .dropdown-content {
+        display: block;
+        
+    }
+    /* contenedor de sección*/
+    .content {
+        padding: 5px;
+        border: 1px solid #ccc;
+    }
+    .section {
+        display: none;
+        background-color:#dedecc ;
+        margin-top: 50px;
+        margin-bottom: 34px;
+        padding: 10px;
+        text-align: justify;
+    }
+    .active {
+        display: block;
+    }
+    h2{
+        text-align: center;
+    }
+    
+
+    /* Media Queries de 600 a 300 */
+    @media (max-width: 300px) {
+        .navbar {
+            flex-direction: column; /* Cambiar a vertical en pantallas pequeñas */
+        }
+        .dropdown-content {
+            min-width: 100%; /* Menú desplegable ocupa todo el ancho */
+        }
+        
+        /* foto docentes */
+          .cuadro {
+                width: 85px; /* Ancho del cuadro en móviles */
+            }
+            img {
+                width: 60px; /* Ancho de la imagen en móviles */
+                height: 60px; /* Altura de la imagen en móviles */
+            }
+    }
+
+
+
+
+/* organigrama docentes*/
+   .organigrama {
+            position: static;
+            z-index: -1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 800px; /* Ancho máximo */
+        }
+        .nivel {
+            display: flex;
+            justify-content: center;
+            margin: 10px 0;
+            flex-wrap: wrap;
+        }
+        .cuadro {
+            border: 1px solid #333;
+            background-color: #fff;
+            padding: 10px;
+            margin: 5px;
+            border-radius: 5px;
+            text-align: center;
+            position: relative;
+            width: 120px; /* Ancho del cuadro */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para mejorar visual */
+        }
+        .linea {
+            position: absolute;
+            width: 2px;
+            background-color: #333;
+        }
+        .linea-horizontal {
+            height: 20px;
+            top: 50px; /* Ajuste para la línea horizontal */
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .linea-vertical {
+            width: 20px;
+            top: 70px; /* Ajuste para la línea vertical */
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        img {
+            width: 80px; /* Ajusta la imagen al ancho del cuadro */
+            height: 80px; /* Ajusta la altura de la imagen */
+            border-radius: 50%; /* Imagen circular */
+        }
+        
+
+
+
+
+
+
+
+
+    /* redes sociales............ */
+
+    footer{    
+    background-color: #056622;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    padding: 0;
+    margin: 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+       }     
+   .social{
+    margin: 6px 0;/*separacion desde menu*/
+    
+       }
+   .social a{
+   text-decoration: none;
+    padding: 0 8px;
+    color: white;
+       }
+       /*color de los iconossociales hover*/
+    .social a:hover{
+    color: black;
+    background-color: white;
+       }
+         
+        
+    </style>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Interactivo</title>
+    <script src="https://kit.fontawesome.com/79aef7dd9c.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="encabezado"> 
+    <img id="logo1" src="logo.png" alt="Logo de la Institución">
+    <img id="logo2" src="llamanos.png" alt="llamanos">
+
+    <p>Centro de educación Alternativa<br>"Prof. Herman Ortiz Camargo"</p>
+    </div>
+
+    <div class="navbar">
+        <div class="dropdown">
+            <button>Inicio Sobre-Nosotros</button>
+            <div class="dropdown-content">
+                <a href="#" onclick="navigateTo('pagina1.html', 'seccion1')">Quienes somos</a>
+                <a href="#" onclick="navigateTo('pagina1.html', 'seccion2')">Mision</a>
+                <a href="#" onclick="navigateTo('pagina1.html', 'seccion3')">Visión</a>
+                <a href="#" onclick="navigateTo('pagina1.html', 'seccion4')">Plantel Docente</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button>Programas Académicos</button>
+            <div class="dropdown-content">
+                <a href="#" onclick="navigateTo('pagina2.html', 'seccion5')">Area Humanistica</a>
+                <a href="#" onclick="navigateTo('pagina2.html', 'seccion6')">Area Tecnica</a>
+                <a href="#" onclick="navigateTo('pagina2.html', 'seccion7')">Modalidad de Estudio</a>
+                <a href="#" onclick="navigateTo('pagina2.html', 'seccion8')">Certificaciones y Titulos</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button>Actividades y Eventos</button>
+            <div class="dropdown-content">
+                <a href="#" onclick="navigateTo('pagina3.html', 'seccion9')">Calendario Academico</a>
+                <a href="#" onclick="navigateTo('pagina3.html', 'seccion10')">Galeria de fotos</a>
+                <a href="#" onclick="navigateTo('pagina3.html', 'seccion11')">Preguntas Frecuentes</a>
+                <a href="#" onclick="navigateTo('pagina3.html', 'seccion12')">Concurso de Proyectos</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button>Inscripción contáctanos</button>
+            <div class="dropdown-content">
+                <a href="#" onclick="navigateTo('pagina4.html', 'seccion13')">Inscribirse</a>
+                <a href="#" onclick="navigateTo('pagina4.html', 'seccion14')">Reservas</a>
+                <a href="#" onclick="navigateTo('pagina4.html', 'seccion15')">Rudeal</a>
+                <a href="#" onclick="navigateTo('pagina4.html', 'seccion16')">Contactanos</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="content">
+        <div id="seccion1" class="section active">
+            <h2>Sección 1</h2>
+            <p>Contenido de la Sección 1.</p>
+        </div>
+        <div id="seccion2" class="section">
+            <h2>Sección 2</h2>
+            <p>Contenido de la Sección 2.</p>
+        </div>
+        <div id="seccion3" class="section">
+            <h2>Sección 3</h2>
+            <p>Contenido de la Sección 3.</p>
+        </div>
+        <div id="seccion4" class="section">
+            <h2>Sección 4</h2>
+            <p>Contenido de la Sección 4.</p>
+        </div>
+        <div id="seccion5" class="section">
+            <h2>Sección 5</h2>
+            <p>Contenido de la Sección 5.</p>
+        </div>
+        <div id="seccion6" class="section">
+            <h2>Sección 6</h2>
+            <p>Contenido de la Sección 6.</p>
+        </div>
+        <div id="seccion7" class="section">
+            <h2>Sección 7</h2>
+            <p>Contenido de la Sección 7.</p>
+        </div>
+        <div id="seccion8" class="section">
+            <h2>Sección 8</h2>
+            <p>Contenido de la Sección 8.</p>
+        </div>
+        <div id="seccion9" class="section">
+            <h2>Sección 9</h2>
+            <p>Contenido de la Sección 9.</p>
+        </div>
+        <div id="seccion10" class="section">
+            <h2>Sección 10</h2>
+            <p>Contenido de la Sección 10.</p>
+        </div>
+        <div id="seccion11" class="section">
+            <h2>Sección 11</h2>
+            <p>Contenido de la Sección 11.</p>
+        </div>
+        <div id="seccion12" class="section">
+            <h2>Sección 12</h2>
+            <p>Contenido de la Sección 12.</p>
+        </div>
+        <div id="seccion13" class="section">
+            <h2>Sección 13</h2>
+            <p>Contenido de la Sección 13.</p>
+        </div>
+        <div id="seccion14" class="section">
+            <h2>Sección 14</h2>
+            <p>Contenido de la Sección 14.</p>
+        </div>
+        <div id="seccion15" class="section">
+            <h2>Sección 15</h2>
+            <p>Contenido de la Sección 15.</p>
+        </div>
+        <div id="seccion16" class="section">
+            <h2>Sección 16</h2>
+            <p>Contenido de la Sección 16.</p>
+        </div>
+    </div>
+
+
+    <footer>         
+        <div class="social">
+            <a="text-center"> Siguenos en: 👉</a=>  
+    
+            <a href="#"> <i class="fa-brands fa-youtube"> </i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" id="boton"><i class="fa-brands fa-square-facebook" ></i> Suscribete</a>
+    
+        </div>
+    </footer>
+    
+    
+
+<script>
+  function navigateTo(page, sectionId) {
+            localStorage.setItem('currentPage', page);
+            localStorage.setItem('currentSection', sectionId);
+            loadPage(page);
+        }
+
+        function loadPage(page) {
+            fetch(page)
+                .then(response => response.text())
+                .then(data => {
+                    document.body.innerHTML = data;
+                    showActiveSection();
+                });
+        }
+
+        function showActiveSection() {
+            const sectionId = localStorage.getItem('currentSection');
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            const selectedSection = document.getElementById(sectionId);
+            if (selectedSection) {
+                selectedSection.classList.add('active');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', showActiveSection);
+    
+  
+    
+</script>
+
+</body>
+</html>

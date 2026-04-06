@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="Ofrecemos educación de calidad en áreas como sistemas informáticos, gastronomía, belleza integral, confección textil y parvularia. Conoce nuestra misión, visión y programas académicos.">
+    <meta name="keywords" content="educación alternativa, sistemas informáticos, gastronomía, belleza integral, confección textil, parvularia, formación técnica, educación humanística">
+    
+    <link rel="icon" href="logo.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <title>C.E.A. "Prof. Hérman Ortíz Camargo"</title>
+    <script src="https://kit.fontawesome.com/79aef7dd9c.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+ 
+    <div class="encabezado"> 
+        <img id="logo1" src="logo.png" alt="Logo de la Institución">
+        <img id="logo2" src="llamanos.png" alt="llamanos">
+    
+        <p id="titulo"><span>CENTRO DE EDUCACIÓN ALTERNATIVA</span><br><span>"Prof. Hérman Ortíz Camargo"</span></p>    
+        </div>
+       
+        <div class="collapse-container">
+            <button class="collapse-btn" onclick="toggleNavbar()">
+                <span class="span-left">Barra de navegación</span>
+                <span class="span-right">☰ Menu</span>
+            </button>
+        </div>
+    
+    <div class="navbar" id="navbar">
+        <div class="dropdown">
+            <button onclick="toggleDropdown(this)">Inicio-Quienes Somos</button>
+            <div class="dropdown-content">
+                <a href="#" onclick="navigateTo('pagina1.html', 'seccion1')">Inicio</a>
+                <a href="#" onclick="navigateTo('pagina1.html', 'seccion2')">Quienes Somos</a>
+                <a href="#" onclick="navigateTo('pagina1.html', 'seccion3')">Misión - Visión</a>
+                <a href="#" onclick="navigateTo('pagina1.html', 'seccion4')">Plantel Docente</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button onclick="toggleDropdown(this)">Programas Académicos</button>
+            <div class="dropdown-content">
+                <a href="#" onclick="navigateTo('pagina2.html', 'seccion5')">Área Humanística</a>
+                <a href="#" onclick="navigateTo('pagina2.html', 'seccion6')">Área Técnica</a>
+                <a href="#" onclick="navigateTo('pagina2.html', 'seccion7')">Modalidad de Estudio</a>
+                <a href="#" onclick="navigateTo('pagina2.html', 'seccion8')">Certificaciones y Títulos</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button onclick="toggleDropdown(this)">Actividades y Eventos</button>
+            <div class="dropdown-content">
+                <a href="#" onclick="navigateTo('pagina3.html', 'seccion9')">Calendario Académico</a>
+                <a href="#" onclick="navigateTo('pagina3.html', 'seccion10')">Galería de Fotos</a>
+                <a href="#" onclick="navigateTo('pagina3.html', 'seccion11')">Preguntas Frecuentes</a>
+                <a href="#" onclick="navigateTo('pagina3.html', 'seccion12')">Concurso de Proyectos</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <button onclick="toggleDropdown(this)">Inscripción contáctanos</button>
+            <div class="dropdown-content">
+                <a href="#" onclick="navigateTo('pagina4.html', 'seccion13')">Inscribirse</a>
+                <a href="#" onclick="navigateTo('pagina4.html', 'seccion14')">Reservas</a>
+                <a href="#" onclick="navigateTo('pagina4.html', 'seccion15')">Rudeal</a>
+                <a href="#" onclick="navigateTo('pagina4.html', 'seccion16')">Contáctanos</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="content">
+        <div id="seccion5" class="section active">
+            <h2>Sección 5</h2>
+            <p>Contenido de la Sección 5.</p>
+        </div>
+        <div id="seccion6" class="section">
+            <h2>Sección 6</h2>
+            <p>Contenido de la Sección 6.</p>
+        </div>
+        <div id="seccion7" class="section">
+            <h2>Sección 7</h2>
+            <p>Contenido de la Sección 7.</p>
+        </div>
+        <div id="seccion8" class="section">
+            <h2>Sección 8</h2>
+            <p>Contenido de la Sección 8.</p>
+        </div>
+    </div>
+
+    <div class="content">
+        <div id="seccion5" class="section active">
+            <h2>Sección 5</h2>
+            <p>Contenido de la Sección 5.</p>
+        </div>
+        <div id="seccion6" class="section">
+            <h2>Sección 6</h2>
+            <p>Contenido de la Sección 6.</p>
+        </div>
+        <div id="seccion7" class="section">
+            <h2>Sección 7</h2>
+            <p>Contenido de la Sección 7.</p>
+        </div>
+        <div id="seccion8" class="section">
+            <h2>Sección 8</h2>
+            <p>Contenido de la Sección 8.</p>
+        </div>
+    </div>
+
+    <div class="content">
+        <div id="seccion9" class="section active">
+            <h2>Sección 9</h2>
+            <p>Contenido de la Sección 9.</p>
+        </div>
+        <div id="seccion10" class="section">
+            <h2>Sección 10</h2>
+            <p>Contenido de la Sección 10.</p>
+        </div>
+        <div id="seccion11" class="section">
+            <h2>Sección 11</h2>
+            <p>Contenido de la Sección 11.</p>
+        </div>
+        <div id="seccion12" class="section">
+            <h2>Sección 12</h2>
+            <p>Contenido de la Sección 12.</p>
+        </div>
+    </div>
+
+    <div class="content">
+        <div id="seccion13" class="section active">
+            <h2>Sección 13</h2>
+            <p>Contenido de la Sección 13.</p>
+        </div>
+        <div id="seccion14" class="section">
+            <h2>Sección 14</h2>
+            <p>Contenido de la Sección 14.</p>
+        </div>
+        <div id="seccion15" class="section">
+            <h2>Sección 15</h2>
+            <p>Contenido de la Sección 15.</p>
+        </div>
+        <div id="seccion16" class="section">
+            <h2>Sección 16</h2>
+            <p>Contenido de la Sección 16.</p>
+        </div>
+    </div>
+
+
+    
+    
+   <footer>         
+        <div class="social">
+            <a="text-center"> Siguenos en: 👉</a=>  
+    
+            <a href="#"> <i class="fa-brands fa-youtube"> </i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" id="boton"><i class="fa-brands fa-square-facebook" ></i> Suscribete</a>
+    
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
